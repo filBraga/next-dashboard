@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Projeto Next.js
 
-## Getting Started
+Este é um projeto [Next.js](https://nextjs.org) criado com [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-First, run the development server:
+## Primeiros Passos
+
+Para iniciar o servidor de desenvolvimento, execute:
 
 ```bash
 npm run dev
-# or
+# ou
 yarn dev
-# or
+# ou
 pnpm dev
-# or
+# ou
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no seu navegador para ver o resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Você pode começar a editar a página modificando o arquivo `app/page.tsx`. A página será atualizada automaticamente conforme você salva o arquivo.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Este projeto utiliza [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) para otimizar e carregar automaticamente a fonte [Geist](https://vercel.com/font), uma nova família de fontes da Vercel.
 
-## Learn More
+## Saiba Mais
 
-To learn more about Next.js, take a look at the following resources:
+Para saber mais sobre Next.js, confira os seguintes recursos:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [Documentação do Next.js](https://nextjs.org/docs) - conheça as funcionalidades e API do Next.js.
+- [Aprenda Next.js](https://nextjs.org/learn) - tutorial interativo de Next.js.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Você também pode acessar o [repositório do Next.js no GitHub](https://github.com/vercel/next.js) - feedbacks e contribuições são bem-vindos!
 
-## Deploy on Vercel
+## Deploy na Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+A maneira mais fácil de fazer deploy do seu app Next.js é usando a [Plataforma Vercel](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme), dos criadores do Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Veja a [documentação de deploy do Next.js](https://nextjs.org/docs/app/building-your-application/deploying) para mais detalhes.
+
+---
+
+## Dashboard Financeiro Pessoal
+
+Boa escolha 🚀 Um Dashboard Financeiro Pessoal é ótimo para treinar full stack.
+
+Abaixo estão 5 features de front-end e 5 de back-end, considerando o stack escolhido (React + Node.js + PostgreSQL + Docker Compose):
+
+### 🔹 Front-end (React)
+
+1. **Autenticação com Login e Registro**
+
+   - Formulários de login/registro com validação.
+   - Integração com API de autenticação (JWT).
+
+2. **Dashboard Interativo com Gráficos**
+
+   - Exibição de receitas, despesas e saldo.
+   - Gráficos dinâmicos (ex: Recharts ou Chart.js) filtráveis por período.
+
+3. **Gestão de Transações**
+
+   - Tela para listar, cadastrar, editar e excluir receitas/despesas.
+   - Filtros por categoria, data e tipo (entrada/saída).
+
+4. **Relatórios Exportáveis**
+
+   - Botão para exportar dados em PDF ou Excel.
+   - Opção de imprimir relatório direto do navegador.
+
+5. **UI Responsiva e Dark Mode**
+   - Layout adaptável para desktop e mobile.
+   - Alternância entre tema claro e escuro.
+
+### 🔹 Back-end (Node.js + PostgreSQL)
+
+1. **Autenticação e Autorização (JWT)**
+
+   - Endpoints de login e registro.
+   - Middleware para proteger rotas privadas.
+
+2. **CRUD de Transações**
+
+   - Endpoints para criar, ler, atualizar e excluir transações.
+   - Suporte a categorias e descrição.
+
+3. **Filtros e Relatórios Dinâmicos**
+
+   - Endpoint que retorna dados filtrados por período, tipo e categoria.
+   - Endpoint que gera relatórios agregados (ex: total de gastos por categoria).
+
+4. **Exportação de Dados**
+
+   - Geração de relatórios em PDF/Excel via API.
+   - Endpoint que retorna arquivo pronto para download.
+
+5. **Integração com Docker + PostgreSQL**
+   - Banco versionado com migrations (ex: Sequelize, Prisma ou Knex).
+   - Docker Compose para orquestrar Node + PostgreSQL + pgAdmin.
